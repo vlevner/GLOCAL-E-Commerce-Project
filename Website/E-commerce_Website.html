@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Post-COVID E-commerce Trends in Canada</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex;
+        }
+        nav {
+            width: 250px;
+            background-color: #003366;
+            color: white;
+            height: 100vh;
+            position: fixed;
+            padding-top: 20px;
+            left: 0;
+            top: 0;
+        }
+        nav a {
+            display: block;
+            padding: 15px;
+            color: white;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background-color: #0055aa;
+        }
+        main {
+            margin-left: 250px;
+            padding: 40px;
+            flex: 1;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        section {
+            margin-bottom: 80px;
+        }
+        h1, h2 {
+            color: #003366;
+        }
+        .section-title {
+            border-bottom: 2px solid #003366;
+            padding-bottom: 5px;
+            margin-bottom: 20px;
+        }
+        .research-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        .research-buttons button {
+            margin: 0;
+            padding: 10px 15px;
+            background-color: #0055aa;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .research-buttons button:hover {
+            background-color: #0077cc;
+        }
+        .research-content {
+            margin-top: 20px;
+            border: 1px solid #ccc;
+            padding: 15px;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+        @media (max-width: 900px) {
+            nav {
+                width: 180px;
+            }
+            main {
+                margin-left: 180px;
+                padding: 20px;
+            }
+        }
+        @media (max-width: 600px) {
+            body {
+                flex-direction: column;
+            }
+            nav {
+                position: relative;
+                width: 100%;
+                height: auto;
+                padding-top: 0;
+            }
+            main {
+                margin-left: 0;
+                padding: 10px;
+            }
+        }
+        /* Data Tables & Downloads */
+        .table-container {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .table-container table {
+            margin: 0 auto;
+            border-collapse: collapse;
+            width: 90%;
+            max-width: 900px;
+            border: 1px solid #ccc;
+        }
+        .table-container th,
+        .table-container td {
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align: left;
+        }
+        .table-container thead {
+            background-color: #e6f0fa;
+        }
+        #data ul li {
+            margin-bottom: 8px;
+        }
+        #data a {
+            color: #0055aa;
+            text-decoration: none;
+        }
+        #data a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Sidebar Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#background">Background Research</a>
+        <a href="#dashboards">Dashboards</a>
+        <a href="#insights">Key Insights</a>
+        <a href="#methodology">Methodology</a>
+        <a href="#about">About This Project</a>
+        <a href="#data">Data Access & Downloads</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home">
+            <h1 class="section-title">Post-COVID E-commerce Trends in Canada</h1>
+            <h2>Subtitle of the Project</h2>
+            <h4>Purpose:</h4>
+            <p>
+                The COVID-19 pandemic significantly changed how Canadians shop, sell, and do business. E-commerce became essential for both consumers and businesses during lockdowns. Understanding this shift is important for three key reasons:
+            </p>
+            <ol>
+                <li>Economic Impact</li>
+                <li>Digital Equity and Access</li>
+                <li>Policy and Future Planning</li>
+            </ol>
+            <p>
+                E-commerce is now a lasting part of Canada’s economy. By exploring how adoption changed across different regions, industries, and age groups, this project supports smarter investments in technology, innovation, and economic inclusion.
+            </p>
+            <h4>Key Question:</h4>
+            <p>How has e-commerce in Canada evolved across time, demographics, sectors, and regions since 2019, and what lasting changes emerged after the COVID-19 lockdowns?</p>
+        </section>
+
+        <!-- Background Research Section -->
+        <section id="background">
+            <h2 class="section-title">Background Research</h2>
+            <p>This section summarizes existing research and context relevant to this project.</p>
+            <div class="research-buttons">
+                <button onclick="showResearch('context')">Contextual Literature</button>
+                <button onclick="showResearch('timeline')">Timeline and Key Events</button>
+                <button onclick="showResearch('definitions')">Definitions & Concepts</button>
+                <button onclick="showResearch('theories')">Guiding Theories</button>
+            </div>
+            <div id="research-display" class="research-content"></div>
+            <script>
+                function showResearch(topic) {
+                    const researchDisplay = document.getElementById("research-display");
+                    const researchContent = {
+                        context: `
+                            <h3>Contextual Literature</h3>
+                            <p>
+                                E-commerce in Canada accelerated dramatically during COVID-19, growing by over 75% between 2019 and 2021. Literature emphasizes digital transformation, consumer adaptation, and small business challenges.
+                            </p>
+                            <ul>
+                                <li>Government and industry reports note long-term adoption beyond the pandemic.</li>
+                                <li>Access gaps in rural areas and among older demographics remain a concern.</li>
+                            </ul>
+                        `,
+                        timeline: `
+                            <div style="width: 100%;"><div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;"><iframe title="Timeline and Key Events" frameborder="0" width="1200" height="675" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="https://view.genially.com/689245b6a844e02ea7e144c1" type="text/html" allowscriptaccess="always" allowfullscreen="true" scrolling="yes" allownetworking="all"></iframe></div></div>
+                        `,
+                        definitions: `
+                            <h3>Definitions & Concepts</h3>
+                            <ul>
+                                <li><strong>E-commerce:</strong> The buying and selling of goods and services online.</li>
+                                <li><strong>Digital Divide:</strong> Inequities in internet access and digital literacy.</li>
+                                <li><strong>Omnichannel:</strong> Retail strategies that integrate physical and digital experiences.</li>
+                            </ul>
+                        `,
+                        theories: `
+                            <h3>Framing Hypotheses and Guiding Theories: Understanding Post-Pandemic E-commerce Trends in Canada</h3>
+                            <p>
+                                The COVID-19 pandemic triggered a major shift in Canadian consumer behavior, particularly in the rapid and widespread adoption of e-commerce platforms. Several theoretical frameworks help explain this transformation, including Diffusion of Innovations Theory, behavioral economics, and public policy theories.
+                            </p>
+                            <h4>Diffusion of Innovations Theory</h4>
+                            <p> According to Everett Rogers’ Diffusion of Innovations Theory, the adoption of new technologies depends on factors such as the perceived advantage of the innovation, the communication channels used to spread information about it, the time required for adoption, and the characteristics of the surrounding social system (Canada Commons, n.d.). During the pandemic, e-commerce offered clear relative advantages—such as health safety and convenience—making it more appealing than traditional shopping. Digital communication platforms enabled fast information sharing, while social influence accelerated trust and uptake. These conditions allowed Canadians to quickly move through adopter categories—from innovators to laggards—reaching a critical mass that normalized e-commerce as a mainstream retail method (Canada Commons, n.d.). </p>
+                            <h4>Behavioral Economics and Consumer Decision-Making</h4>
+                            <p>Behavioral economics further explains how consumers responded to pandemic uncertainty. The crisis triggered a widespread need for psychological reassurance, prompting consumers to rely on digital platforms that offered convenience, safety, and emotional comfort (Livingstone, 2020). The urgency of health concerns and economic pressures reshaped shopping priorities, leading to increased purchases of essential goods, wellness products, and trusted brand items. This shift highlights the importance of consumer trust and regulatory transparency as online commerce continues to evolve.</p>
+                            <h4>Public Policy Responses and Theoretical Frameworks (NEEDS REVIEW)</h4>
+                            <p>Public policy theories such as the Advocacy Coalition Framework and Kingdon’s Policy Windows offer insight into how governments responded to e-commerce growth. During the pandemic, windows of opportunity opened for rapid digital transformation, prompting policy responses that supported online infrastructure and consumer protections. These responses reflect how crises can trigger temporary alignment among stakeholders, enabling swift policy innovation and support for digital commerce.</p>
+                            <h4>Hypotheses on E-commerce Persistence</h4>
+                            <p>Empirical data suggests that many e-commerce habits formed during the pandemic may endure in the long term. Between February 2020 and July 2022, Canadian e-commerce retail sales surged by 67.9%, with e-commerce's share of total retail sales rising from 3.9% in 2019 to 6.2% in 2022 (Zanzana & Martin, 2023). Though initial peaks have declined slightly, levels remain significantly higher than pre-pandemic benchmarks. Additionally, demographic factors play a major role: younger, wealthier, and more digitally literate consumers have shown greater e-commerce adoption, while older or lower-income individuals face more barriers to access. </p>
+                            <p>A national survey on grocery shopping behavior found that even by early 2022, 65% of consumers had not returned to pre-pandemic habits. Only 9 respondents indicated they would “definitely” revert to old routines, suggesting lasting behavioral changes (Galushko & Riabchyk, 2024). Based on these findings, it is reasonable to hypothesize that e-commerce will remain a prominent component of Canadian retail, particularly among digitally connected demographics. </p>
+                        `
+                    };
+                    researchDisplay.innerHTML = researchContent[topic] || "<p>Content not available.</p>";
+                }
+            </script>
+        </section>
+
+        <!-- Dashboards Section -->
+        <section id="dashboards">
+            <h2 class="section-title">Dashboards</h2>
+            <div class='tableauPlaceholder' id='viz1754677374904' style='position: relative'><noscript><a href='#'><img alt='E-commerce Trends in Canada ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Ov&#47;OverviewDash_17537200057260&#47;Overviewdashboard&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='path' value='views&#47;OverviewDash_17537200057260&#47;Overviewdashboard?:language=en-US&amp;:embed=true&amp;:sid=&amp;:redirect=auth' /> <param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Ov&#47;OverviewDash_17537200057260&#47;Overviewdashboard&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1754677374904');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.minWidth='1259px';vizElement.style.maxWidth='1359px';vizElement.style.width='100%';vizElement.style.minHeight='735px';vizElement.style.maxHeight='835px';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.minWidth='1259px';vizElement.style.maxWidth='1359px';vizElement.style.width='100%';vizElement.style.minHeight='735px';vizElement.style.maxHeight='835px';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else { vizElement.style.width='100%';vizElement.style.height='2577px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+            <div class='tableauPlaceholder' id='viz1754677208985' style='position: relative'><noscript><a href='#'><img alt='Dashboard 2 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Bo&#47;Book1_17527772087600&#47;Dashboard2&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Book1_17527772087600&#47;Dashboard2' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Bo&#47;Book1_17527772087600&#47;Dashboard2&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1754677208985');                    var vizElement = divElement.getElementsByTagName('object')[0];                    if ( divElement.offsetWidth > 800 ) { vizElement.style.minWidth='1259px';vizElement.style.maxWidth='1359px';vizElement.style.width='100%';vizElement.style.minHeight='735px';vizElement.style.maxHeight='835px';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else if ( divElement.offsetWidth > 500 ) { vizElement.style.minWidth='1259px';vizElement.style.maxWidth='1359px';vizElement.style.width='100%';vizElement.style.minHeight='735px';vizElement.style.maxHeight='835px';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';} else { vizElement.style.width='100%';vizElement.style.height='977px';}                     var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+        </section>
+
+        <!-- Key Insights Section -->
+        <section id="insights">
+            <h2 class="section-title">Key Insights</h2>
+            <p>Here we summarize the most important takeaways and trends from our analysis.</p>
+        </section>
+
+        <!-- Methodology Section -->
+        <section id="methodology">
+            <h2 class="section-title">Methodology</h2>
+            <!-- 1. Research Design -->
+  <section id="research-design">
+    <h3>1. Research Design</h3>
+    <ul>
+      <li><strong>Approach:</strong> Specify whether the study is <em>quantitative</em>, <em>qualitative</em>, or <em>mixed methods</em>.</li>
+      <li><strong>Purpose:</strong> Explain why this approach suits analyzing post-COVID e-commerce trends (e.g., measurable changes in online sales, consumer behavior shifts).</li>
+      <li><strong>Scope:</strong> State the period covered (e.g., <time>2018–2024</time> to include pre-COVID, during-COVID, and post-COVID phases).</li>
+    </ul>
+  </section>
+
+  <!-- 2. Data Sources -->
+  <section id="data-sources">
+    <h3>2. Data Sources</h3>
+
+    <!-- Primary -->
+    <section>
+      <ul>
+        <li>Surveys or interviews with consumers / business owners</li>
+        <li>Sampling method and sample size (describe sampling frame, recruitment, response rate)</li>
+      </ul>
+    </section>
+
+    <!-- Criteria -->
+    <section>
+      <h4>Inclusion / Exclusion Criteria</h4>
+      <ul>
+        <li>Types of businesses included (e.g., retail, services)</li>
+        <li>Geographic scope (e.g., Canada; note if any provinces/territories excluded)</li>
+      </ul>
+    </section>
+  </section>
+
+  <!-- 3. Data Collection Process -->
+  <section id="data-collection">
+    <h3>3. Data Collection Process</h3>
+    <h4>Data Cleaning</h4>
+<ul>
+    <li><strong>Datasets 1-4:</strong>
+        <br>
+        <ul>
+            <li>Renamed columns to maintain consistency between datasets.</li>
+            <li>Kept only valuable columns: <code>Region</code>, <code>Business characteristics</code>, <code>Percentage of total sales online</code>, <code>VALUE</code>, <code>STATUS</code>.</li>
+            <li>Handled inconsistent values with <code>.str.replace</code>.</li>
+            <li>Pivot table: changed <code>Percentage of total sales online</code> values to be variables of the datasets.</li>
+            <li>Reordered columns so that datasets are easier to read.</li>
+            <li>Missing values: filled in with zeros to retain structure of the dataset and keep <em>Average percentage</em> accurate.</li>
+        </ul>
+        <br>
+    </li>
+    <li><strong>Dataset 5:</strong>
+        <br>
+        <ul>
+            <li>Kept only valuable columns: <code>REF_DATE</code>, <code>Online shoppers and type of good and service</code>, <code>Age group</code>, <code>VALUE</code>.</li>
+            <li>Renamed columns.</li>
+            <li>Pivot table: changed <code>Age group</code> values to be the variables of the datasets.</li>
+            <li>Missing values: removed rows 3 and 5 due to excessive missing data that was not useful for analysis.</li>
+        </ul>
+        <br>
+    </li>
+    <li><strong>Dataset 6:</strong>
+        <br>
+        <ul>
+            <li>Kept only valuable columns: <code>REF_DATE</code>, <code>North American Industry Classification System (NAICS)</code>, <code>Sales</code>, <code>Adjustments</code>, <code>VALUE</code>.</li>
+            <li>Renamed columns.</li>
+            <li>Missing values: filled with mean by <em>Industry</em> and <em>Year/Month</em>.</li>
+        </ul>
+    </li>
+</ul>
+
+<h4>Merging / Joining</h4>
+<p>
+Although the original plan was to merge Datasets 1–4 to create a unified dataset for analysis, Dataset 1 contained percentage bins with a different structure compared to the others. Due to this inconsistency, merging was not appropriate. Instead, I established relational links between the datasets based on common variables such as region and business characteristics, allowing for comparative and cross-sectional analysis while preserving the integrity of each dataset's structure.
+</p>
+    </section>
+
+  <!-- 5. Analytical Methods -->
+  <section id="analytical-methods">
+    <h3>5. Analytical Methods</h3>
+<ul>
+  <li><strong>Descriptive statistics:</strong> Calculated average e-commerce sales percentages by year, business type (urban vs rural), province, and industry. Identified top-performing provinces (e.g., Ontario at 8.50%) and industries (e.g., Information & Cultural Industries at ~14%).</li>
+  <br>
+  <li><strong>Trend analysis:</strong> Tracked year-over-year changes in e-commerce share (e.g., largest increase in 2020 at 77.02%). Compared sales performance across 2021–2024 to identify post-COVID recovery patterns.</li>
+  <br>
+  <li><strong>Demographic segmentation:</strong> Analyzed online purchasing behavior by age groups (15–24, 25–44, 45–64, 65+), differentiating between product categories such as digital goods, physical goods, and services.</li>
+  <br>
+  <li><strong>Visualization tools:</strong> Developed interactive dashboards in Tableau featuring line charts (sales trends), bar charts (industry and demographic comparisons), area charts (urban vs rural differences), and geographic heatmaps (provincial breakdowns).</li>
+  <br>
+  <li><strong>Comparative analysis:</strong> Linked datasets on region, business characteristics, and time periods to assess relationships between geographic location, business type, and sales performance without merging inconsistent datasets.</li>
+  <br>
+</ul>
+  </section>
+
+  <!-- 6. Limitations -->
+  <section id="limitations">
+    <h3>6. Limitations</h3>
+    <ul>
+      <li>Data availability: missing months/years or inconsistent reporting across sources.</li>
+      <li>External confounders: inflation, supply-chain disruptions, policy changes.</li>
+      <li>Assumptions: list any modeling or data assumptions used in analysis.</li>
+    </ul>
+  </section>
+
+  <!-- 7. Ethical Considerations -->
+  <section id="ethical-considerations">
+    <h3>7. Ethical Considerations</h3>
+    <ul>
+      <li>Data privacy: procedures for handling survey/proprietary data, anonymization steps.</li>
+      <li>Source citation: ensure proper attribution for all datasets and reports used.</li>
+    </ul>
+  </section>
+  
+
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2 class="section-title">About This Project</h2>
+            <p>Learn about the team, objectives, and motivation behind this project.</p>
+        </section>
+
+        <!-- DATA ACCESS & DOWNLOADS -->
+<section id="data">
+    <h2 class="section-title">Data Access & Downloads</h2>
+    <!-- Download Links Section -->
+    <h3>Downloads</h3>
+    <!-- Full datasets -->
+    <strong>Full Datasets + Metafiles</strong>
+    <ul>
+        <li><a href="full_datasets/online_sales_2021.zip" download>Dataset 1 – % of Total Sales Online 2021</a></li>
+        <li><a href="full_datasets/online_sales_2022.zip" download>Dataset 2 – % of Total Sales Online 2022</a></li>
+        <li><a href="full_datasets/online_sales_2023.zip" download>Dataset 3 – % of Total Sales Online 2023</a></li>
+        <li><a href="full_datasets/online_sales_2024.zip" download>Dataset 4 – % of Total Sales Online 2024</a></li>
+        <li><a href="full_datasets/goods_and_services_purchased_online_by_age_group.zip" download>Dataset 5 – Goods & Services Purchased Online by Age</a></li>
+        <li><a href="full_datasets/monthly_retail_trade_e-commerce_sales.zip" download>Dataset 6 – Monthly Retail Trade E-Commerce Sales</a></li>
+    </ul>
+    <br>
+    <!-- Cleaned datasets -->
+    <strong>Cleaned Datasets</strong>
+    <ul>
+        <li><a href="cleaned_datasets/online_sales_2021_cleaned.csv" download>Dataset 1 – % of Total Sales Online 2021 (Cleaned)</a></li>
+        <li><a href="cleaned_datasets/online_sales_2022_cleaned.csv" download>Dataset 2 – % of Total Sales Online 2022 (Cleaned)</a></li>
+        <li><a href="cleaned_datasets/online_sales_2023_cleaned.csv" download>Dataset 3 – % of Total Sales Online 2023 (Cleaned)</a></li>
+        <li><a href="cleaned_datasets/online_sales_2024_cleaned.csv" download>Dataset 4 – % of Total Sales Online 2024 (Cleaned)</a></li>
+        <li><a href="cleaned_datasets/df_age_group_cleaned.csv" download>Dataset 5 – Goods & Services Purchased Online by Age (Cleaned)</a></li>
+        <li><a href="cleaned_datasets/Monthly_ESales_clean.csv" download>Dataset 6 – Monthly Retail Trade E-Commerce Sales (Cleaned)</a></li>
+    </ul>
+    <br>
+    <!-- ===== Data Dictionaries ===== -->
+    <h3>Data Dictionary</h3>
+
+    <!-- Table 1: Datasets 1–4 -->
+    <div class="table-container">
+        <!-- Title -->
+        <h4>Datasets 1–4: Avg. Percentage of Total Sales Online (2021–2024)</h4>
+
+        <!-- Table -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Variable</th>
+                    <th>Description</th>
+                    <th>Type</th>
+                    <th>Units / Format</th>
+                    <th>Example</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Region</td>
+                    <td>Province or territory</td>
+                    <td>Categorical</td>
+                    <td>String</td>
+                    <td>Alberta</td>
+                </tr>
+                <tr>
+                    <td>Business Characteristics</td>
+                    <td>Attributes defining a business</td>
+                    <td>Categorical</td>
+                    <td>String</td>
+                    <td>Urban</td>
+                </tr>
+                <tr>
+                    <td>% Sales Online</td>
+                    <td>Share of sales made online</td>
+                    <td>Numeric</td>
+                    <td>%</td>
+                    <td>5.5</td>
+                </tr>
+                <tr>
+                    <td>Avg. % Sales</td>
+                    <td>Average share of sales online</td>
+                    <td>Numeric</td>
+                    <td>%</td>
+                    <td>6.6</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Table 2: Dataset 5 -->
+    <div class="table-container">
+        <h4>Dataset 5: Goods & Services Purchased Online by Age (2018, 2020)</h4>
+        <table>
+            <thead>
+                <tr>
+                    <th>Variable</th>
+                    <th>Description</th>
+                    <th>Type</th>
+                    <th>Units / Format</th>
+                    <th>Example</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Year</td>
+                    <td>Data collection year</td>
+                    <td>Numeric</td>
+                    <td>Year</td>
+                    <td>2018</td>
+                </tr>
+                <tr>
+                    <td>Goods Type</td>
+                    <td>Product category</td>
+                    <td>Categorical</td>
+                    <td>String</td>
+                    <td>Physical goods</td>
+                </tr>
+                <tr>
+                    <td>Age Group</td>
+                    <td>Age range of consumers</td>
+                    <td>Categorical</td>
+                    <td>String</td>
+                    <td>15-24</td>
+                </tr>
+                <tr>
+                    <td>Percentage</td>
+                    <td>Share of group purchasing online</td>
+                    <td>Numeric</td>
+                    <td>%</td>
+                    <td>29.1</td>
+                </tr>
+                <tr>
+                    <td>Total 15+</td>
+                    <td>Overall consumers 15+</td>
+                    <td>Numeric</td>
+                    <td>%</td>
+                    <td>76.7</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Table 3: Dataset 6 -->
+    <div class="table-container">
+        <h4>Dataset 6: Monthly Retail Trade E-Commerce Sales</h4>
+        <table>
+            <thead>
+                <tr>
+                    <th>Variable</th>
+                    <th>Description</th>
+                    <th>Type</th>
+                    <th>Units / Format</th>
+                    <th>Example</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Year/Month</td>
+                    <td>Data collection period</td>
+                    <td>Numeric</td>
+                    <td>YYYY-MM</td>
+                    <td>2018-02</td>
+                </tr>
+                <tr>
+                    <td>Industry</td>
+                    <td>Economic sector</td>
+                    <td>Categorical</td>
+                    <td>String</td>
+                    <td>Retail trade</td>
+                </tr>
+                <tr>
+                    <td>Sales</td>
+                    <td>Type of sales</td>
+                    <td>Categorical</td>
+                    <td>String</td>
+                    <td>Retail e-commerce sales</td>
+                </tr>
+                <tr>
+                    <td>Dollars (000s)</td>
+                    <td>Amount spent</td>
+                    <td>Numeric</td>
+                    <td>$</td>
+                    <td>1,110,045</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+</main>
+</body>
+
+</html>
